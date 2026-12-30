@@ -1,37 +1,37 @@
-# Hayal Panom
+# Vision Board Studio
 
-Tarayıcıda çalışan, tek dosyalık ve açık kaynaklı bir vision board oluşturucu. Hedeflerini, fikirlerini ve ilham veren görselleri sürükleyip düzenleyebileceğin kişisel bir panoda bir araya getir.
+A free, open-source vision board maker that runs entirely in your browser. Bring goals, ideas, and inspiration together on a personal board you can arrange and save.
 
-## Özellikler
+## Features
 
-- Cihazından fotoğraf ekle; görseller hiçbir sunucuya yüklenmez.
-- Metin, not kartları ve çıkartmalar ekle.
-- Öğeleri sürükleyerek taşı, köşelerinden boyutlandır ve döndür.
-- Panonun arka plan rengini değiştir.
-- Panonu JSON dosyası olarak kaydet ve daha sonra yeniden aç.
-- Panoyu PNG olarak dışa aktar.
-- Mobil ekranda ve masaüstünde kullan.
-- Harici kütüphane veya kurulum gerektirmez; tarayıcıda yerel çalışır.
+- Add photos from your device. Images stay on your device and are never uploaded.
+- Add text, note cards, and stickers.
+- Drag items to move them, resize them from the corner, and rotate them.
+- Change the board background color.
+- Save your board as a portable JSON file and open it later.
+- Export the board as a PNG image.
+- Works on desktop and mobile browsers.
+- No build step, external libraries, or installation required.
 
-## Kullanım
+## Getting started
 
-1. Bu depoyu klonla veya `index.html` dosyasını indir.
-2. `index.html` dosyasını güncel bir web tarayıcısında aç.
-3. Soldaki araçlarla panona fotoğraf, metin, not veya çıkartma ekle.
-4. Öğeleri seçip sürükle. Seçiliyken sağ alt köşedeki tutamaçla boyutlandır; döndürme düğmesine basarak 15 derecelik adımlarla döndür.
-5. **Panoyu kaydet** ile düzenlenebilir bir JSON kopyası al. **Pano yükle** ile daha önce kaydettiğin JSON dosyasını aç.
-6. **PNG olarak indir** ile yalnızca panoyu görsel olarak dışa aktar.
+1. Clone this repository or download `index.html`.
+2. Open `index.html` in a modern web browser.
+3. Use the toolbar to add a photo, text, note, or sticker.
+4. Drag items to arrange them. Use the corner handle to resize an item and the rotate control to turn it in 15-degree steps.
+5. Choose **Save board** to download an editable JSON file. Choose **Open board** to load a saved JSON file.
+6. Choose **Export PNG** to download an image of the board without the editor controls.
 
-Metin ve notları düzenlemek için kartın üzerine çift tıkla. Seçili öğeyi **Delete** veya **Backspace** ile silebilirsin. Dokunmatik ekranda öğeleri parmağınla taşıyabilirsin.
+Double-click a text or note card to edit it. Select an item and press **Delete** or **Backspace** to remove it. Touchscreen users can drag items with a finger.
 
-## Gizlilik
+## Privacy
 
-Uygulama tamamen tarayıcıda çalışır. Eklediğin fotoğraflar cihazında kalır; uygulama herhangi bir sunucuya istek göndermez. Panonu başka cihaza taşımak için JSON dosyasını kendin kaydedip aktar.
+The app runs locally in your browser and makes no network requests. Photos you add are not sent to a server. To move a board to another device, save and transfer its JSON file yourself.
 
-## Geliştirme
+## Development
 
-Uygulama düz HTML, CSS ve JavaScript kullanır. Geliştirme sunucusu veya derleme adımı yoktur. Değişiklikleri `index.html` içinde yapıp dosyayı tarayıcıda yenilemen yeterli.
+Vision Board Studio uses plain HTML, CSS, and JavaScript. There is no development server or build process. Edit `index.html` and refresh it in your browser to see changes.
 
-## Lisans
+## License
 
-MIT lisansı. Ayrıntılar için [`LICENSE`](LICENSE) dosyasına bak.
+Released under the MIT License. See [`LICENSE`](LICENSE) for details.
